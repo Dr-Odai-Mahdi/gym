@@ -1,4 +1,4 @@
-const C='gym-apps-2',F=["men.html", "men.png", "men.webmanifest", "women.html", "women.png", "women.webmanifest", "rhythmic.html", "rhythmic.png", "rhythmic.webmanifest"];
+const C='gym-apps-3',F=["men.html", "men.png", "men.webmanifest", "women.html", "women.png", "women.webmanifest", "rhythmic.html", "rhythmic.png", "rhythmic.webmanifest"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F.map(x=>new Request(x,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('gym-apps-')&&x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 // الإنترنت أولاً حتى يصل التحديث مباشرة، والنسخة المحفوظة إذا لا يوجد إنترنت
