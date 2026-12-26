@@ -1,0 +1,1 @@
+{"name": "درجات الجمناستك الفني للرجال", "short_name": "جمناستك الرجال", "lang": "ar", "dir": "rtl", "start_url": "./men.html", "scope": "./men.html", "display": "standalone", "background_color": "#ffffff", "theme_color": "#ffffff", "icons": [{"src": "men.png", "sizes": "512x512", "type": "image/png"}], "id": "./men.html"}
